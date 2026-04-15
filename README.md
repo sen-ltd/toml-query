@@ -94,3 +94,9 @@ cargo test
 ## License
 
 MIT — see `LICENSE`.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/i-built-jq-for-toml-because-my-shell-scripts-deserved-better-51ai
+<!-- /sen-publish:links -->
